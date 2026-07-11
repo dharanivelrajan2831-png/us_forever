@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quiz 3 ❤️</title>
+
+<style>
+body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#ffd6e7;
+font-family:Arial;
+}
+
+.box{
+background:white;
+padding:25px;
+width:320px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 15px pink;
+}
+
+h2{
+color:#ff2d7a;
+}
+
+button{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:none;
+border-radius:10px;
+background:#ff4d88;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff0066;
+}
+
+#msg{
+margin-top:15px;
+font-weight:bold;
+color:#ff0066;
+display:none;
+}
+
+#next{
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>❤️ Quiz 3 ❤️</h2>
+
+<p><b>There is no me without...?</b></p>
+
+<button onclick="wrong()">Love</button>
+
+<button onclick="wrong()">Life</button>
+
+<button onclick="correct()">You ❤️</button>
+
+<p id="msg">🥹 Hehe... You know me well Ammu 💎💓</p>
+
+<button id="next" onclick="location.href='quiz4.html'">
+Next ❤️
+</button>
+
+</div>
+
+<script>
+
+function correct(){
+document.getElementById("msg").style.display="block";
+document.getElementById("next").style.display="block";
+}
+
+function wrong(){
+alert("❌ Oops... Try Again Papu ❤️");
+}
+
+</script>
+
+</body>
+</html>
